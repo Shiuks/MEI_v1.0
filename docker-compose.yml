@@ -1,0 +1,9 @@
+version: '3.8'
+services:
+  mei-dashboard:
+    build: .
+    ports:
+      - "8050:8050"
+    volumes:
+      - ./experiments:/app/experiments
+      - ./dashboard:/app/dashboard
